@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="de">
 <head>
@@ -274,6 +275,203 @@ body>section{scroll-snap-align:start;scroll-snap-stop:normal;scroll-margin-top:6
 .hero-buttons{flex-direction:column;align-items:stretch}
 .hero-buttons .rank-button{width:100%}
 }
+
+
+/* ==============================
+   LMS WEIHNACHTS-DESIGN
+   Nur Darstellung – keine System-/Funktionsänderungen
+   ============================== */
+:root{
+--black:#0b2118;
+--black2:#123326;
+--text:#f5f0e5;
+--muted:#c0c8bd;
+--gold:#d8b86c;
+--gold2:#f0d99c;
+--border:#345444;
+--white:#fff;
+--owner:#9e2528;
+--supporter:#bd4770;
+--admin:#287a83;
+--builder:#347c4b;
+--premium:#c08b36;
+}
+
+body{
+ background:radial-gradient(ellipse at 50% -15%,#28563c 0%,#122b20 42%,#0a1711 100%);
+}
+
+.top-notice{
+ background:linear-gradient(90deg,#7e1d25,#a52b32 48%,#7e1d25);
+ color:#fff1cf;
+ border-bottom:1px solid #d8b86c;
+ position:relative;
+}
+.top-notice:before,.top-notice:after{
+ content:"✦";
+ color:#f0d99c;
+ padding:0 12px;
+}
+
+.navbar{
+ background:rgba(8,29,20,.97);
+ border-bottom:1px solid #8e713c;
+ box-shadow:0 5px 22px rgba(0,0,0,.2);
+}
+.nav-links a:hover{color:#f0d99c}
+.server-nav-button{
+ background:linear-gradient(135deg,#e9cf8a,#b78b3c);
+ color:#18251b;
+ border:1px solid #f1dfaa;
+}
+
+.hero{
+ background:
+ radial-gradient(circle at 85% 20%,rgba(214,185,112,.13),transparent 25%),
+ linear-gradient(115deg,#0b2118 0%,#143b2a 52%,#1d4932 100%);
+}
+.hero:after{
+ background:radial-gradient(circle,rgba(226,201,143,.10),rgba(255,255,255,.015) 60%,transparent 70%);
+}
+.hero-label,.section-label{color:#e6c77e}
+.hero p,.section-description{color:#d1d8ce}
+
+.section,.status-section,.docs-section{
+ background:#101e17;
+ color:#f5f0e5;
+}
+.discord-section,.partner-section{
+ background:linear-gradient(135deg,#142c20,#1a3326);
+ color:#f5f0e5;
+}
+.discord-content .section-label{color:#e6c77e}
+.discord-content p{color:#d1d8ce}
+
+.rank-button.premium{
+ background:linear-gradient(135deg,#e8cf8d,#b78a38);
+ color:#1b261d;
+ border:1px solid #f4e3b2;
+}
+.rank-button.dark{
+ background:#173b2a;
+ color:#fff4dc;
+ border:1px solid #9a7a43;
+}
+.rank-button.admin{
+ background:#236c70;
+ border-color:#4b9b91;
+ box-shadow:0 4px 0 #174b4d;
+}
+.rank-button.supporter{
+ background:#a93646;
+ border-color:#d16b70;
+ box-shadow:0 4px 0 #70222d;
+}
+.rank-button.owner{
+ background:#8d2028;
+ border-color:#bd4a4e;
+ box-shadow:0 4px 0 #58151b;
+}
+.rank-button.builder{
+ background:#34774a;
+ border-color:#62a875;
+ box-shadow:0 4px 0 #1e5030;
+}
+.rank-button.premium{box-shadow:0 4px 0 #806027}
+
+.team-card,.status-box,.contact-box,.doc-card{
+ background:#172a20;
+ border-color:#3a5944;
+}
+.team-card:hover,.doc-card:hover{
+ background:#1d3829;
+ border-color:#c4a15a;
+}
+.team-name,.doc-card h3,.status-title,.contact-item strong{color:#f4ead2}
+.team-profile,.footer-column a:hover{color:#e6c77e}
+.rank.premium{background:#b6812f}
+.rank.admin{background:#287a83}
+.rank.builder{background:#347c4b}
+.rank.owner{background:#9e2528}
+
+.status-settings-button{
+ background:#193326;
+ border-color:#60744f;
+ color:#f0d99c;
+}
+.status-settings-menu{
+ background:#172a20;
+ border-color:#60744f;
+ color:#f5f0e5;
+}
+.status-box{
+ background:linear-gradient(110deg,#173326,#1d3d2b);
+ border-color:#60744f;
+}
+.player-count{color:#e8c879}
+
+.contact-box{border-color:#526b50}
+.contact-item{border-color:#3a5944}
+.contact-item span,.contact-text p{color:#d1d8ce}
+
+.doc-folder{
+ background:linear-gradient(145deg,#e8cb7c,#b88b3b);
+}
+.doc-folder:before{background:#d9b866}
+
+.connection-window{border:2px solid #c5a15b}
+.connection-content h2{color:#193b29}
+.copy-button{
+ background:linear-gradient(135deg,#e8cb7c,#c39743);
+ border-color:#f1dda5;
+ color:#1b261d;
+ box-shadow:0 4px 0 #88652a;
+}
+.connection-step.active{border-color:#9c7c42;background:#f4f0e4}
+.step-number{background:#17432d}
+
+.cookie-button{
+ border-color:#d9bd79;
+ background:#f7efdb;
+}
+
+.partner-caption{color:#d1d8ce}
+.partner-caption strong{color:#f0d99c}
+
+footer{
+ background:linear-gradient(135deg,#091710,#10271b);
+ color:#e4e0d4;
+ border-top:1px solid #8b703d;
+}
+.footer-brand p,.footer-column a{color:#b9c4b8}
+.footer-bottom{border-top-color:#34513d;color:#9da99c}
+
+/* Dezenter fallender Schnee ohne Eingriff in Bedienelemente */
+body:before{
+ content:"";
+ position:fixed;
+ inset:-120px 0 0;
+ z-index:500;
+ pointer-events:none;
+ opacity:.42;
+ background-image:
+  radial-gradient(2px 2px at 35px 45px,rgba(255,255,255,.9) 50%,transparent 60%),
+  radial-gradient(2px 2px at 115px 135px,rgba(255,255,255,.8) 50%,transparent 60%),
+  radial-gradient(3px 3px at 205px 75px,rgba(255,255,255,.75) 50%,transparent 60%),
+  radial-gradient(2px 2px at 275px 190px,rgba(255,255,255,.8) 50%,transparent 60%),
+  radial-gradient(2px 2px at 345px 115px,rgba(255,255,255,.75) 50%,transparent 60%);
+ background-size:390px 260px;
+ animation:lmsSnowfall 18s linear infinite;
+}
+@keyframes lmsSnowfall{
+ from{transform:translate3d(0,-40px,0)}
+ to{transform:translate3d(35px,260px,0)}
+}
+
+@media(prefers-reduced-motion:reduce){
+ body:before{animation:none}
+}
+
 </style>
 </head>
 <body>
@@ -282,7 +480,7 @@ body>section{scroll-snap-align:start;scroll-snap-stop:normal;scroll-margin-top:6
 
 <header class="navbar">
 <a href="#start" class="logo-area">
-<img src="WhatsApp_Image_2026-07-11_at_15.30.43-removebg-preview.png" alt="LMS Server">
+<img src="WhatsApp_Image_2026-07-11_at_15.30.43-removebg-preview (2).png" alt="LMS Server">
 </a>
 
 <nav class="nav-links">
@@ -487,7 +685,7 @@ body>section{scroll-snap-align:start;scroll-snap-stop:normal;scroll-margin-top:6
 <footer>
 <div class="footer-grid">
 <div class="footer-brand">
-<img src="WhatsApp_Image_2026-07-11_at_15.30.43-removebg-preview.png" alt="LMS">
+<img src="WhatsApp_Image_2026-07-11_at_15.30.43-removebg-preview (2).png" alt="LMS">
 <p>LMS Server – dein Minecraft Netzwerk mit eigenen Projekten und Community.</p>
 </div>
 
